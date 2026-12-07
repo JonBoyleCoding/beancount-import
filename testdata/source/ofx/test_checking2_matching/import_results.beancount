@@ -13,7 +13,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-11 * "INVBANKTRAN - DEBIT CARD PURCHASE AMAZON MKTPLACE PMTS AMZN.COM/BILL WA"
+2018-06-11 * "DEBIT CARD PURCHASE AMAZON MKTPLACE PMTS AMZN.COM/BILL WA"
   Assets:Checking:MyBank  -27.68 USD
     date: 2018-06-11
     ofx_fitid: "c91d80d9358f433cd9ab34f"
@@ -36,7 +36,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-11 * "INVBANKTRAN - CHECK RECEIVED"
+2018-06-11 * "CHECK RECEIVED"
   Assets:Checking:MyBank   75.60 USD
     date: 2018-06-11
     ofx_fitid: "9a69c0efa290c0aa6cd2e96"
@@ -59,7 +59,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-11 * "INVBANKTRAN - DIRECT DEBIT CHASE TRNSFR DR"
+2018-06-11 * "DIRECT DEBIT CHASE TRNSFR DR"
   Assets:Checking:MyBank  -20.28 USD
     date: 2018-06-11
     ofx_fitid: "7565f8c69ff4148710c25d7"
@@ -82,7 +82,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-11 * "INVBANKTRAN - DEBIT CARD PURCHASE POS1234 7-ELEVEN SACRAMENTO CA"
+2018-06-11 * "DEBIT CARD PURCHASE POS1234 7-ELEVEN SACRAMENTO CA"
   Assets:Checking:MyBank  -36.07 USD
     date: 2018-06-11
     ofx_fitid: "bfea1b3fc6b9cd383d62383"
@@ -105,7 +105,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-11 * "INVBANKTRAN - DEBIT CARD PURCHASE STARBUCKS STORE 12345"
+2018-06-11 * "DEBIT CARD PURCHASE STARBUCKS STORE 12345"
   Assets:Checking:MyBank  -79.70 USD
     date: 2018-06-11
     ofx_fitid: "13517076f2512f0830a4380"
@@ -128,7 +128,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-12 * "INVBANKTRAN - DEBIT CARD PURCHASE POS1234 WAL-MART #1234 SACRAMENTO CA"
+2018-06-12 * "DEBIT CARD PURCHASE POS1234 WAL-MART #1234 SACRAMENTO CA"
   Assets:Checking:MyBank  -94.49 USD
     date: 2018-06-12
     ofx_fitid: "d1f6c4345793074d46e3502"
@@ -151,7 +151,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-12 * "INVBANKTRAN - DEBIT CARD PURCHASE POS1234 TARGET T-1234"
+2018-06-12 * "DEBIT CARD PURCHASE POS1234 TARGET T-1234"
   Assets:Checking:MyBank  -46.80 USD
     date: 2018-06-12
     ofx_fitid: "c994842e8c0170e8262860d"
@@ -174,7 +174,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-12 * "INVBANKTRAN - DEBIT CARD PURCHASE POS9999 TARGET T-1234"
+2018-06-12 * "DEBIT CARD PURCHASE POS9999 TARGET T-1234"
   Assets:Checking:MyBank  -46.00 USD
     date: 2018-06-12
     ofx_fitid: "3bebaf840f4451980de527a"
@@ -197,7 +197,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-13 * "INVBANKTRAN - DEBIT CARD PURCHASE AMAZON MKTPLACE PMTS W WWW.AMAZON.CO WA"
+2018-06-13 * "DEBIT CARD PURCHASE AMAZON MKTPLACE PMTS W WWW.AMAZON.CO WA"
   Assets:Checking:MyBank  -9.90 USD
     date: 2018-06-13
     ofx_fitid: "87ddbe56b49fdfad11c9a5b"
@@ -220,7 +220,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-14 * "INVBANKTRAN - DIRECT DEPOSIT MYCOMPANY PAYROLL"
+2018-06-14 * "DIRECT DEPOSIT MYCOMPANY PAYROLL"
   Assets:Checking:MyBank   98.16 USD
     date: 2018-06-14
     ofx_fitid: "e92c27aa0ce372e7842bb27"
@@ -243,7 +243,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-14 * "INVBANKTRAN - DEBIT CARD PURCHASE POS1234 SHELL Service"
+2018-06-14 * "DEBIT CARD PURCHASE POS1234 SHELL Service"
   Assets:Checking:MyBank  -97.05 USD
     date: 2018-06-14
     ofx_fitid: "d3c478700a7412ddea3bc74"
@@ -266,7 +266,7 @@
 ;               "source_account": "Assets:Checking:MyBank"
 ;             }
 ;           ]
-2018-06-15 * "INVBANKTRAN - DEBIT CARD PURCHASE COFFEE HOUSE NEW YORK NY"
+2018-06-15 * "DEBIT CARD PURCHASE COFFEE HOUSE NEW YORK NY"
   Assets:Checking:MyBank  -70.71 USD
     date: 2018-06-15
     ofx_fitid: "41fc88f8bb518e9b5c000c7"

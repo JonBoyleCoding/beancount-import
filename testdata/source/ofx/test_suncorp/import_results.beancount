@@ -13,7 +13,7 @@
 ;               "source_account": "Assets:Checking:Suncorp"
 ;             }
 ;           ]
-2013-12-15 * "STMTTRN - EFTPOS WDL HANDYWAY ALDI STORE GEELONG WEST VICAU"
+2013-12-15 * "EFTPOS WDL HANDYWAY ALDI STORE GEELONG WEST VICAU"
   Assets:Checking:Suncorp  -16.85 AUD
     date: 2013-12-15
     ofx_fitid: "1"

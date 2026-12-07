@@ -13,7 +13,7 @@
 ;               "source_account": "Assets:Savings:Fidelity:Cash"
 ;             }
 ;           ]
-2022-11-23 * "INVBANKTRAN - ELECTRONIC FUNDS TRANSFER RCVD"
+2022-11-23 * "ELECTRONIC FUNDS TRANSFER RCVD"
   Assets:Savings:Fidelity:Cash   1111.00 USD
     date: 2022-11-23
     ofx_fitid: "Z0000000000000000000003"
@@ -25,7 +25,7 @@
 ;; info: {"filename": "<testdata>/fidelity_treasury.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2023-01-19 * "BUYDEBT - YOU BOUGHT"
+2023-01-19 * "YOU BOUGHT"
   Assets:Savings:Fidelity:T912796Z77      96000 T912796Z77 {0.9929688541666666666666666667 USD}
     date: 2023-01-19
     ofx_fitid: "Z0000000000000000000009"
@@ -48,7 +48,7 @@
 ;; info: {"filename": "<testdata>/fidelity_treasury.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2023-03-21 * "SELLOTHER - REDEMPTION PAYOUT"
+2023-03-21 * "REDEMPTION PAYOUT"
   Assets:Savings:Fidelity:T912796Z77             -96000 T912796Z77 {} @ 1 USD
     date: 2023-03-21
     ofx_fitid: "Z0464551608101420230321"

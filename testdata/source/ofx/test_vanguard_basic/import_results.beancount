@@ -13,7 +13,7 @@
 ;               "source_account": "Assets:Investment:Vanguard:VFINX"
 ;             }
 ;           ]
-2011-07-15 * "SELLMF - THIS IS A MEMO"
+2011-07-15 * "THIS IS A MEMO"
   Assets:Investment:Vanguard:VFINX     -42.123 VFINX {} @ 100 USD
     date: 2011-07-15
     ofx_fitid: "01234567890.0123.07152011.0"

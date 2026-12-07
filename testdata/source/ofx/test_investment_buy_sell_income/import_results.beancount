@@ -2,7 +2,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-02 * "INCOME - DIV"
+2018-07-02 *
   Assets:Investment:MyBank:Cash   62.65 USD
     date: 2018-07-02
     ofx_fitid: "fd2561ce31fca077e.87f.0"
@@ -13,7 +13,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-09 * "INCOME - DIV"
+2018-07-09 *
   Assets:Investment:MyBank:Cash   79.36 USD
     date: 2018-07-09
     ofx_fitid: "b7b7c2d1ed2107a05.91c.e"
@@ -24,7 +24,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-09 * "INCOME - DIV"
+2018-07-09 *
   Assets:Investment:MyBank:Cash   84.97 USD
     date: 2018-07-09
     ofx_fitid: "86dc8b0770f1583be.6b2.8"
@@ -35,7 +35,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-10 * "INCOME - DIV"
+2018-07-10 *
   Assets:Investment:MyBank:Cash   98.24 USD
     date: 2018-07-10
     ofx_fitid: "b9ffa5afd2b02b418b.4ed.6"
@@ -46,7 +46,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-10 * "INCOME - DIV"
+2018-07-10 *
   Assets:Investment:MyBank:Cash   90.20 USD
     date: 2018-07-10
     ofx_fitid: "0dc909094220704bf.c5.6"
@@ -57,7 +57,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-10 * "INCOME - DIV"
+2018-07-10 *
   Assets:Investment:MyBank:Cash   86.76 USD
     date: 2018-07-10
     ofx_fitid: "ccdb6a24f107053d47.ab3.8"
@@ -68,7 +68,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-10 * "INCOME - DIV"
+2018-07-10 *
   Assets:Investment:MyBank:Cash   73.47 USD
     date: 2018-07-10
     ofx_fitid: "7c6779dc3ceb37328d.5e0.e"
@@ -79,7 +79,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-10 * "INCOME - DIV"
+2018-07-10 *
   Assets:Investment:MyBank:Cash   75.57 USD
     date: 2018-07-10
     ofx_fitid: "5edc79aaa46e67da46.cff.7"
@@ -101,7 +101,7 @@
 ;               "source_account": "Assets:Investment:MyBank:Cash"
 ;             }
 ;           ]
-2018-07-24 * "INVBANKTRAN - PORTFOLIO SRVCS. FEE PORTFOLIO S"
+2018-07-24 * "PORTFOLIO SRVCS. FEE PORTFOLIO S"
   Assets:Investment:MyBank:Cash  -8.48 USD
     date: 2018-07-24
     ofx_fitid: "4b50d5-548.13"
@@ -113,7 +113,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-07-31 * "INCOME - INTEREST"
+2018-07-31 *
   Assets:Investment:MyBank:Cash   57.91 USD
     date: 2018-07-31
     ofx_fitid: "ea13308d69059413.f73.9"
@@ -124,7 +124,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-08-01 * "BUYSTOCK"
+2018-08-01 *
   Expenses:Investment:MyBank:Fees         63.4869 USD
   Expenses:Investment:MyBank:Commission   23.0233 USD
   Assets:Investment:MyBank:SDVMV         60.01318 SDVMV {67.141053527 USD}
@@ -138,7 +138,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-08-01 * "INCOME - DIV"
+2018-08-01 *
   Assets:Investment:MyBank:Cash   42.30 USD
     date: 2018-08-01
     ofx_fitid: "ba3db75b5ed7f44e2.f10.0"
@@ -149,7 +149,7 @@
 ;; info: {"filename": "<testdata>/investment_buy_sell_income.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-08-01 * "SELLSTOCK"
+2018-08-01 *
   Expenses:Investment:MyBank:Fees          31.9944 USD
   Expenses:Investment:MyBank:Commission    57.7239 USD
   Assets:Investment:MyBank:EEBHF         -41.50416 EEBHF {} @ 83.661853593 USD

@@ -13,7 +13,7 @@
 ;               "source_account": "Liabilities:Credit-Card"
 ;             }
 ;           ]
-2017-05-08 * "STMTTRN - SOME MEMO"
+2017-05-08 * "SOME MEMO"
   Liabilities:Credit-Card  -5.50 AUD
     date: 2017-05-08
     ofx_fitid: "201705080001"

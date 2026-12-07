@@ -13,7 +13,7 @@
 ;               "source_account": "Assets:Savings:Fidelity"
 ;             }
 ;           ]
-2012-07-20 * "INVBANKTRAN - Check Paid #0000001001"
+2012-07-20 * "Check Paid #0000001001"
   Assets:Savings:Fidelity  -1500.00 USD
     check: 1001
     date: 2012-07-20
@@ -37,7 +37,7 @@
 ;               "source_account": "Assets:Savings:Fidelity"
 ;             }
 ;           ]
-2012-07-27 * "INVBANKTRAN - TRANSFERRED FROM VS X10-08144-1"
+2012-07-27 * "TRANSFERRED FROM VS X10-08144-1"
   Assets:Savings:Fidelity   115.83 USD
     date: 2012-07-27
     ofx_fitid: "X0000000000000000000002"
@@ -60,7 +60,7 @@
 ;               "source_account": "Assets:Savings:Fidelity"
 ;             }
 ;           ]
-2012-07-27 * "INVBANKTRAN - BILL PAYMENT CITICORP CHOICE /0001/N********"
+2012-07-27 * "BILL PAYMENT CITICORP CHOICE /0001/N********"
   Assets:Savings:Fidelity  -197.11 USD
     date: 2012-07-27
     ofx_fitid: "X0000000000000000000003"
@@ -83,7 +83,7 @@
 ;               "source_account": "Assets:Savings:Fidelity"
 ;             }
 ;           ]
-2012-07-27 * "INVBANKTRAN - DIRECT DEBIT HOMESTREET LS LOAN PMT"
+2012-07-27 * "DIRECT DEBIT HOMESTREET LS LOAN PMT"
   Assets:Savings:Fidelity  -197.12 USD
     date: 2012-07-27
     ofx_fitid: "X0000000000000000000004"

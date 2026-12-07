@@ -13,7 +13,7 @@
 ;               "source_account": "Liabilities:Credit-Card:Amex"
 ;             }
 ;           ]
-2013-11-24 * "STMTTRN - PRUNE NEW YORK - 7101466 RESTAURANT"
+2013-11-24 * "PRUNE NEW YORK - 7101466 RESTAURANT"
   Liabilities:Credit-Card:Amex  -143.94 USD
     date: 2013-11-24
     ofx_fitid: "320133280255184014"
@@ -37,7 +37,7 @@
 ;               "source_account": "Liabilities:Credit-Card:Amex"
 ;             }
 ;           ]
-2013-11-25 * "STMTTRN - TAKAHACHI RESTAURANTNEW YORK - 000451990 RESTAURANT"
+2013-11-25 * "TAKAHACHI RESTAURANTNEW YORK - 000451990 RESTAURANT"
   Liabilities:Credit-Card:Amex  -28.05 USD
     date: 2013-11-25
     ofx_fitid: "320133290268683266"
@@ -61,7 +61,7 @@
 ;               "source_account": "Liabilities:Credit-Card:Amex"
 ;             }
 ;           ]
-2013-11-26 * "STMTTRN - UNION MARKET - HOUSNEW YORK - 47155 GROCERY STORE"
+2013-11-26 * "UNION MARKET - HOUSNEW YORK - 47155 GROCERY STORE"
   Liabilities:Credit-Card:Amex  -18.76 USD
     date: 2013-11-26
     ofx_fitid: "320133300285014247"

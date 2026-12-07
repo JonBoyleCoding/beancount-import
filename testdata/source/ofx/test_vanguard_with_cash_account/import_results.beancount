@@ -2,7 +2,7 @@
 ;; info: {"filename": "<testdata>/vanguard.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2011-07-15 * "SELLMF - THIS IS A MEMO"
+2011-07-15 * "THIS IS A MEMO"
   Assets:Investment:Vanguard:VFINX     -42.123 VFINX {} @ 100 USD
     date: 2011-07-15
     ofx_fitid: "01234567890.0123.07152011.0"
@@ -27,7 +27,7 @@
 ;               "source_account": "Assets:Investment:Vanguard:Cash"
 ;             }
 ;           ]
-2011-07-15 * "Transfer due to: SELLMF - THIS IS A MEMO"
+2011-07-15 * "Transfer due to: THIS IS A MEMO"
   Assets:Investment:Vanguard:Cash  -4212.30 USD
     date: 2011-07-15
     ofx_fitid: ">01234567890.0123.07152011.0"

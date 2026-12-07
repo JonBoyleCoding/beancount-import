@@ -11,7 +11,7 @@
 ;               "source_account": "Assets:Retirement:Vanguard:Company401k:PreTax:VANGUARD-92202V351"
 ;             }
 ;           ]
-2014-09-26 * "BUYMF - PRETAX"
+2014-09-26 *
   Assets:Retirement:Vanguard:Company401k:PreTax:VANGUARD-92202V351  14.61137 VANGUARD-92202V351 {46.06 USD}
     date: 2014-09-26
     ofx_fitid: "1234567890123456790AAA"
@@ -22,7 +22,7 @@
 ;; info: {"filename": "<testdata>/vanguard401k.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2014-09-26 * "BUYMF - MATCH"
+2014-09-26 *
   Assets:Retirement:Vanguard:Company401k:Match:VANGUARD-92202V351  7.30568 VANGUARD-92202V351 {46.06 USD}
     date: 2014-09-26
     ofx_fitid: "1234567890123456791AAA"
@@ -42,7 +42,7 @@
 ;               "source_account": "Assets:Retirement:Vanguard:Company401k:PreTax:VANGUARD-92202V351"
 ;             }
 ;           ]
-2014-10-10 * "BUYMF - PRETAX"
+2014-10-10 *
   Assets:Retirement:Vanguard:Company401k:PreTax:VANGUARD-92202V351  15.25039 VANGUARD-92202V351 {44.13 USD}
     date: 2014-10-10
     ofx_fitid: "1234567890123456793AAA"
@@ -53,7 +53,7 @@
 ;; info: {"filename": "<testdata>/vanguard401k.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2014-10-10 * "BUYMF - MATCH"
+2014-10-10 *
   Assets:Retirement:Vanguard:Company401k:Match:VANGUARD-92202V351  7.62519 VANGUARD-92202V351 {44.13 USD}
     date: 2014-10-10
     ofx_fitid: "1234567890123456794AAA"
@@ -73,7 +73,7 @@
 ;               "source_account": "Assets:Retirement:Vanguard:Company401k"
 ;             }
 ;           ]
-2014-10-10 * "BUYMF - OTHERVEST"
+2014-10-10 *
   Assets:Retirement:Vanguard:Company401k  7.62519 VANGUARD-92202V351 {44.13 USD}
     date: 2014-10-10
     ofx_fitid: "1234567890123456796AAA"

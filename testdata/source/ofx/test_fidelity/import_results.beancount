@@ -2,7 +2,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-20 * "BUYSTOCK - YOU BOUGHT"
+2012-07-20 * "YOU BOUGHT"
   Expenses:Investment:Fidelity:Commissions    7.9500 USD
   Assets:Investment:Fidelity:INTC                100 INTC {25.635 USD}
     date: 2012-07-20
@@ -16,7 +16,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-27 * "BUYSTOCK - YOU BOUGHT"
+2012-07-27 * "YOU BOUGHT"
   Expenses:Investment:Fidelity:Commissions    7.9500 USD
   Assets:Investment:Fidelity:SDRL                128 SDRL {39.3909 USD}
     date: 2012-07-27
@@ -30,7 +30,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-27 * "BUYSTOCK - YOU BOUGHT"
+2012-07-27 * "YOU BOUGHT"
   Expenses:Investment:Fidelity:Commissions    7.9500 USD
   Assets:Investment:Fidelity:HI                  115 HI {17.25 USD}
     date: 2012-07-27
@@ -44,7 +44,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-31 * "BUYSTOCK - YOU BOUGHT"
+2012-07-31 * "YOU BOUGHT"
   Expenses:Investment:Fidelity:Commissions    7.9500 USD
   Assets:Investment:Fidelity:CLCT                 69 CLCT {14.4699 USD}
     date: 2012-07-31
@@ -58,7 +58,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-31 * "BUYSTOCK - YOU BOUGHT"
+2012-07-31 * "YOU BOUGHT"
   Expenses:Investment:Fidelity:Commissions    7.9500 USD
   Assets:Investment:Fidelity:XIN                 386 XIN {2.5887 USD}
     date: 2012-07-31
@@ -72,7 +72,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-07-31 * "INCOME - DIV - DIVIDEND RECEIVED"
+2012-07-31 * "DIVIDEND RECEIVED"
   Assets:Investment:Fidelity:Cash   5.53 USD
     date: 2012-07-31
     ofx_fitid: "0123456789021301520120731"
@@ -95,7 +95,7 @@
 ;               "source_account": "Assets:Investment:Fidelity:Cash"
 ;             }
 ;           ]
-2012-07-31 * "INVBANKTRAN - INTEREST EARNED"
+2012-07-31 * "INTEREST EARNED"
   Assets:Investment:Fidelity:Cash   0.24 USD
     date: 2012-07-31
     ofx_fitid: "0123456789021301320120731"
@@ -107,7 +107,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-08-20 * "BUYSTOCK - REINVESTMENT"
+2012-08-20 * "REINVESTMENT"
   Assets:Investment:Fidelity:XIN    4.909 XIN {2.9474 USD}
     date: 2012-08-20
     ofx_fitid: "0123456789023501220120820"
@@ -120,7 +120,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-08-20 * "INCOME - DIV - DIVIDEND RECEIVED"
+2012-08-20 * "DIVIDEND RECEIVED"
   Assets:Investment:Fidelity:Cash   15.44 USD
     date: 2012-08-20
     ofx_fitid: "0123456789023501320120820"
@@ -143,7 +143,7 @@
 ;               "source_account": "Assets:Investment:Fidelity:Cash"
 ;             }
 ;           ]
-2012-08-20 * "INVBANKTRAN - LATE SETTLEMENT FEE"
+2012-08-20 * "LATE SETTLEMENT FEE"
   Assets:Investment:Fidelity:Cash  -0.97 USD
     date: 2012-08-20
     ofx_fitid: "0123456789023501120120820"
@@ -155,7 +155,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-08-31 * "BUYSTOCK - REINVESTMENT"
+2012-08-31 * "REINVESTMENT"
   Assets:Investment:Fidelity:CLCT   1.573 CLCT {14.257 USD}
     date: 2012-08-31
     ofx_fitid: "0123456789024401120120831"
@@ -168,7 +168,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-08-31 * "INCOME - DIV - DIVIDEND RECEIVED"
+2012-08-31 * "DIVIDEND RECEIVED"
   Assets:Investment:Fidelity:Cash   22.43 USD
     date: 2012-08-31
     ofx_fitid: "0123456789024401220120831"
@@ -191,7 +191,7 @@
 ;               "source_account": "Assets:Investment:Fidelity:Cash"
 ;             }
 ;           ]
-2012-08-31 * "INVBANKTRAN - INTEREST EARNED"
+2012-08-31 * "INTEREST EARNED"
   Assets:Investment:Fidelity:Cash   0.16 USD
     date: 2012-08-31
     ofx_fitid: "0123456789024401420120831"
@@ -203,7 +203,7 @@
 ;; info: {"filename": "<testdata>/fidelity.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2012-09-01 * "INCOME - DIV - DIVIDEND RECEIVED"
+2012-09-01 * "DIVIDEND RECEIVED"
   Assets:Investment:Fidelity:Cash   22.50 USD
     date: 2012-09-01
     ofx_fitid: "0123456789024801220120901"

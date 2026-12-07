@@ -2,7 +2,7 @@
 ;; info: {"filename": "<testdata>/vanguard_roth_ira.ofx", "type": "application/x-ofx"}
 
 ; features: []
-2018-06-21 * "REINVEST - DIV"
+2018-06-21 *
   Assets:Retirement:Vanguard:Roth-IRA:TYCDT  31.704 TYCDT {2.94 USD}
     date: 2018-06-21
     ofx_fitid: "7c9254b784a.a9bd.edcfa27b.b"
